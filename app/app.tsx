@@ -5,13 +5,12 @@ export default function App() {
   const [numero, setNumero] = useState<number | null>(null);
   
   const premios: Record<number, { nome: string; img: any }> = {
-    1: { nome: "Garrafa", img: require("/assets/P1.png") },
-    2: { nome: "Capinha de Celular", img: require("/assets/P2.png") },
-    3: { nome: "Teclado", img: require("/assets/P3.png") },
-    4: { nome: "Mochila", img: require("/assets/P4.png") },
-    5: { nome: "Tênis", img: require("/assets/P5.png") },
-  };
-  
+    1: { nome: "Garrafa",        img: require("../assets/images/P1.jpg") },
+    2: { nome: "Capinha de Celular", img: require("../assets/images/P2.jpg") },
+    3: { nome: "Teclado",        img: require("../assets/images/P3.jpg") },
+    4: { nome: "Mochila",        img: require("../assets/images/P4.jpg") },
+    5: { nome: "Tênis",          img: require("../assets/images/P5.jpg") },
+  };  
 
   function sortear() {
     const n = Math.floor(Math.random() * 5) + 1;
